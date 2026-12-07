@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HM Sayeed Ahmed | পোর্টফোলিও | আরবি-বাংলা-ইংরেজি প্রশ্নপত্র, অনুবাদ, টাইপিং, ডিজাইন ও ভিডিও</title>
+<title>HMS Works | HM Sayeed Ahmed | আরবি প্রশ্নপত্র, অনুবাদ, টাইপিং, ডিজাইন ও ভিডিও</title>
 <meta name="description" content="মাদরাসা ও প্রতিষ্ঠানের জন্য আরবি, বাংলা ও ইংরেজি প্রশ্নপত্র, অনুবাদ, টাইপিং, PDF থেকে Word, ডিজাইন ও ভিডিও এডিটিং।">
 <meta property="og:type" content="website">
-<meta property="og:title" content="HM Sayeed Ahmed | আরবি প্রশ্নপত্র, অনুবাদ, টাইপিং, ডিজাইন ও ভিডিও">
+<meta property="og:title" content="HMS Works | HM Sayeed Ahmed | আরবি প্রশ্নপত্র, অনুবাদ, টাইপিং, ডিজাইন ও ভিডিও">
 <meta property="og:description" content="মাদরাসা ও প্রতিষ্ঠানের জন্য আরবি, বাংলা ও ইংরেজি প্রশ্নপত্র, অনুবাদ, টাইপিং, ডিজাইন ও ভিডিও এডিটিং। কাজের নমুনা দেখুন।">
 <meta property="og:url" content="https://stgraphicsdesigner-oss.github.io/">
 <meta property="og:image" content="https://stgraphicsdesigner-oss.github.io/media/og-image.jpg">
@@ -29,7 +29,15 @@
   /* nav */
   nav{position:sticky;top:0;z-index:20;background:rgba(246,244,238,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
   nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-  .brand{font-weight:700;font-size:20px;color:var(--green-2)}
+  .brand{font-weight:700;font-size:20px;color:var(--green-2);display:flex;flex-direction:column;line-height:1.15}
+  .brand b{font-size:22px;letter-spacing:.5px}
+  .brand b i{font-style:normal;color:var(--gold)}
+  .brand small{font-size:11.5px;font-weight:500;color:var(--muted);letter-spacing:.2px}
+  .about{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px}
+  .about .logo{width:96px;height:96px;border-radius:24px;background:var(--green-2);color:#fff;display:grid;place-items:center;font-weight:700;font-size:26px;letter-spacing:.5px}
+  .about .logo i{font-style:normal;color:var(--gold)}
+  .about p{color:var(--muted)}
+  .about h2{margin-top:0}
   .links{display:flex;gap:22px;font-weight:500;color:var(--muted)}
   .links a:hover{color:var(--green)}
   .btn{display:inline-flex;align-items:center;gap:8px;background:var(--green);color:#fff;padding:11px 20px;border-radius:999px;font-weight:600;transition:.2s}
@@ -123,7 +131,7 @@
     .links{display:none}
   }
   @media (max-width:560px){
-    .grid,.gallery,.thumbs,.videos,.steps{grid-template-columns:1fr}
+    .grid,.gallery,.thumbs,.videos,.steps,.about{grid-template-columns:1fr}
     .vid.wide{grid-column:auto}
     .contact{padding:30px}
   }
@@ -134,7 +142,7 @@
 
 <nav>
   <div class="wrap">
-    <a class="brand" href="#">HM Sayeed Ahmed</a>
+    <a class="brand" href="#"><b>HMS <i>Works</i></b><small>HM Sayeed Ahmed</small></a>
     <div class="links">
       <a href="#services">সেবা</a>
       <a href="#work">প্রশ্নপত্রের নমুনা</a>
@@ -150,7 +158,7 @@
   <div class="wrap">
     <div>
       <div class="arabic-deco">بسم الله الرحمن الرحيم</div>
-      <div style="font-weight:600;color:var(--green);margin-bottom:6px">আসসালামু আলাইকুম, আমি HM Sayeed Ahmed</div>
+      <div style="font-weight:600;color:var(--green);margin-bottom:6px">আসসালামু আলাইকুম, আমি HM Sayeed Ahmed, HMS Works-এর পক্ষ থেকে</div>
       <h1>আরবি, বাংলা ও ইংরেজি <span>প্রশ্নপত্র, অনুবাদ ও টাইপিং</span>, এক জায়গায়</h1>
       <p class="lead">মাদরাসা, স্কুল ও ব্যক্তিগত কাজের জন্য নির্ভুল টাইপ, সুন্দর ফরম্যাট আর সময়মতো ডেলিভারি। সঙ্গে ডিজাইন ও ভিডিও এডিটিং।</p>
       <div class="cta">
@@ -180,15 +188,15 @@
     <h2>আমার সেবাসমূহ</h2>
     <p class="sub">ছোট একটা পাতা থেকে পুরো বছরের পরীক্ষার প্রশ্ন, সব কাজ যত্ন নিয়ে করা হয়।</p>
     <div class="grid">
-      <div class="svc"><div class="ico">۝</div><h3>আরবি প্রশ্নপত্র</h3><p>নাহু, সরফ, হাদিস, ফিকহ, বালাগাতসহ সব কিতাবের প্রশ্ন, আরবি ফরম্যাট ও সংখ্যায়।</p><div class="price">দাম জানতে <a href="https://wa.me/8801318024424" target="_blank" rel="noopener"><b>WhatsApp করুন →</b></a></div></div>
-      <div class="svc"><div class="ico">⇄</div><h3>বাংলা ⇄ আরবি অনুবাদ</h3><p>বাংলা থেকে আরবি ও আরবি থেকে বাংলায় নির্ভুল অনুবাদ।</p><div class="price">দাম জানতে <a href="https://wa.me/8801318024424" target="_blank" rel="noopener"><b>WhatsApp করুন →</b></a></div></div>
-      <div class="svc"><div class="ico">💍</div><h3>নিকাহনামা আরবিতে অনুবাদ</h3><p>বাংলাদেশি নিকাহনামা (ফরম ১৬০১) পুরোটা আরবিতে, বিদেশে জমা দেওয়ার উপযোগী ফরম্যাটে।</p><div class="price">দাম জানতে <a href="https://wa.me/8801318024424" target="_blank" rel="noopener"><b>WhatsApp করুন →</b></a></div></div>
-      <div class="svc"><div class="ico">📄</div><h3>PDF থেকে Word</h3><p>স্ক্যান বা PDF ফাইল থেকে সম্পাদনাযোগ্য Word ফাইল।</p><div class="price">দাম জানতে <a href="https://wa.me/8801318024424" target="_blank" rel="noopener"><b>WhatsApp করুন →</b></a></div></div>
-      <div class="svc"><div class="ico">⌨</div><h3>বাংলা ও ইংরেজি টাইপিং</h3><p>বিজয়/সুতনী ও ইউনিকোড দুটোতেই দ্রুত, নির্ভুল টাইপ।</p><div class="price">দাম জানতে <a href="https://wa.me/8801318024424" target="_blank" rel="noopener"><b>WhatsApp করুন →</b></a></div></div>
-      <div class="svc"><div class="ico">🗓</div><h3>রুটিন, এলান ও ফরম</h3><p>পরীক্ষার রুটিন, প্রবেশপত্র, ভর্তি ফরম, বেফাকের আবেদন ফরম।</p><div class="price">দাম জানতে <a href="https://wa.me/8801318024424" target="_blank" rel="noopener"><b>WhatsApp করুন →</b></a></div></div>
-      <div class="svc"><div class="ico">✎</div><h3>গ্রাফিক ডিজাইন</h3><p>আইডি কার্ড, রসিদ বই, ব্যানার, লোগো, ক্যালিগ্রাফি (Illustrator/Photoshop)।</p><div class="price">দাম জানতে <a href="https://wa.me/8801318024424" target="_blank" rel="noopener"><b>WhatsApp করুন →</b></a></div></div>
-      <div class="svc"><div class="ico">▶</div><h3>ভিডিও এডিটিং</h3><p>অ্যানিমেটেড গল্প, শর্টস/রিলস, টিউটোরিয়াল ও বিজ্ঞাপন ভিডিও।</p><div class="price">দাম জানতে <a href="https://wa.me/8801318024424" target="_blank" rel="noopener"><b>WhatsApp করুন →</b></a></div></div>
-      <div class="svc"><div class="ico">🖼</div><h3>থাম্বনেইল ডিজাইন</h3><p>ইউটিউব ও ফেসবুকের জন্য নজরকাড়া থাম্বনেইল।</p><div class="price">দাম জানতে <a href="https://wa.me/8801318024424" target="_blank" rel="noopener"><b>WhatsApp করুন →</b></a></div></div>
+      <div class="svc"><div class="ico">۝</div><h3>আরবি প্রশ্নপত্র</h3><p>নাহু, সরফ, হাদিস, ফিকহ, বালাগাতসহ সব কিতাবের প্রশ্ন, আরবি ফরম্যাট ও সংখ্যায়।</p><div class="price">দাম জানতে <a href="https://wa.me/8801895457979" target="_blank" rel="noopener"><b>WhatsApp করুন →</b></a></div></div>
+      <div class="svc"><div class="ico">⇄</div><h3>বাংলা ⇄ আরবি অনুবাদ</h3><p>বাংলা থেকে আরবি ও আরবি থেকে বাংলায় নির্ভুল অনুবাদ।</p><div class="price">দাম জানতে <a href="https://wa.me/8801895457979" target="_blank" rel="noopener"><b>WhatsApp করুন →</b></a></div></div>
+      <div class="svc"><div class="ico">💍</div><h3>নিকাহনামা আরবিতে অনুবাদ</h3><p>বাংলাদেশি নিকাহনামা (ফরম ১৬০১) পুরোটা আরবিতে, বিদেশে জমা দেওয়ার উপযোগী ফরম্যাটে।</p><div class="price">দাম জানতে <a href="https://wa.me/8801895457979" target="_blank" rel="noopener"><b>WhatsApp করুন →</b></a></div></div>
+      <div class="svc"><div class="ico">📄</div><h3>PDF থেকে Word</h3><p>স্ক্যান বা PDF ফাইল থেকে সম্পাদনাযোগ্য Word ফাইল।</p><div class="price">দাম জানতে <a href="https://wa.me/8801895457979" target="_blank" rel="noopener"><b>WhatsApp করুন →</b></a></div></div>
+      <div class="svc"><div class="ico">⌨</div><h3>বাংলা ও ইংরেজি টাইপিং</h3><p>বিজয়/সুতনী ও ইউনিকোড দুটোতেই দ্রুত, নির্ভুল টাইপ।</p><div class="price">দাম জানতে <a href="https://wa.me/8801895457979" target="_blank" rel="noopener"><b>WhatsApp করুন →</b></a></div></div>
+      <div class="svc"><div class="ico">🗓</div><h3>রুটিন, এলান ও ফরম</h3><p>পরীক্ষার রুটিন, প্রবেশপত্র, ভর্তি ফরম, বেফাকের আবেদন ফরম।</p><div class="price">দাম জানতে <a href="https://wa.me/8801895457979" target="_blank" rel="noopener"><b>WhatsApp করুন →</b></a></div></div>
+      <div class="svc"><div class="ico">✎</div><h3>গ্রাফিক ডিজাইন</h3><p>আইডি কার্ড, রসিদ বই, ব্যানার, লোগো, ক্যালিগ্রাফি (Illustrator/Photoshop)।</p><div class="price">দাম জানতে <a href="https://wa.me/8801895457979" target="_blank" rel="noopener"><b>WhatsApp করুন →</b></a></div></div>
+      <div class="svc"><div class="ico">▶</div><h3>ভিডিও এডিটিং</h3><p>অ্যানিমেটেড গল্প, শর্টস/রিলস, টিউটোরিয়াল ও বিজ্ঞাপন ভিডিও।</p><div class="price">দাম জানতে <a href="https://wa.me/8801895457979" target="_blank" rel="noopener"><b>WhatsApp করুন →</b></a></div></div>
+      <div class="svc"><div class="ico">🖼</div><h3>থাম্বনেইল ডিজাইন</h3><p>ইউটিউব ও ফেসবুকের জন্য নজরকাড়া থাম্বনেইল।</p><div class="price">দাম জানতে <a href="https://wa.me/8801895457979" target="_blank" rel="noopener"><b>WhatsApp করুন →</b></a></div></div>
     </div>
     <p class="note">দাম কাজের পরিমাণ, ভাষা ও সময় দেখে ঠিক হয়। মাদরাসার পুরো বছরের প্রশ্ন বা বেশি কাজে বিশেষ ছাড়। ফাইল পাঠালেই দাম জানিয়ে দেব।</p>
   </div>
@@ -198,7 +206,7 @@
   <div class="wrap">
     <div class="eyebrow">বাস্তব কাজ থেকে</div>
     <h2>প্রশ্নপত্রের নমুনা</h2>
-    <p class="sub">নিচের সবগুলো আমার নিজের করা কাজ। গোপনীয়তার জন্য প্রতিষ্ঠানের নাম বদলে "নমুনা মাদরাসা" লেখা হয়েছে, আর নিকাহনামার সব ব্যক্তিগত তথ্য ঢেকে দেওয়া হয়েছে। বড় করে দেখতে ছবিতে চাপুন।</p>
+    <p class="sub">নিচের সবগুলো আমার নিজের করা কাজ। কিছু নমুনায় গোপনীয়তার জন্য প্রতিষ্ঠানের নাম বদলে "নমুনা মাদরাসা" লেখা হয়েছে, আর নিকাহনামার সব ব্যক্তিগত তথ্য ঢেকে দেওয়া হয়েছে। বড় করে দেখতে ছবিতে চাপুন।</p>
     <div class="tabs">
       <button class="tab on" data-f="all">সব</button>
       <button class="tab" data-f="ar">আরবি</button>
@@ -272,6 +280,19 @@
   </div>
 </section>
 
+<section id="about" style="padding-top:20px">
+  <div class="wrap">
+    <div class="about">
+      <div class="logo">HMS<br><i>Works</i></div>
+      <div>
+        <div class="eyebrow">আমার সম্পর্কে</div>
+        <h2>HMS Works কী?</h2>
+        <p>HMS Works হলো HM Sayeed Ahmed-এর কাজের নাম। গত ৬ শিক্ষাবর্ষ ধরে মাদরাসা ও প্রতিষ্ঠানের জন্য ১১০০+ প্রশ্নপত্র, অনুবাদ, টাইপিং, ডিজাইন ও ভিডিওর কাজ করছি। আপনি সরাসরি আমার সঙ্গেই কথা বলবেন, আমিই কাজটা করে দেব।</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="contact">
   <div class="wrap">
     <div class="contact">
@@ -280,16 +301,16 @@
         <p>প্রশ্নপত্র, অনুবাদ, টাইপিং, ডিজাইন বা ভিডিও, যেকোনো কাজের জন্য সরাসরি মেসেজ দিন। সাধারণত কয়েক ঘণ্টার মধ্যেই উত্তর দিই।</p>
       </div>
       <div class="cbtns">
-        <a class="cbtn wa" href="https://wa.me/8801318024424?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%95%E0%A6%BE%E0%A6%9C%20%E0%A6%95%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87" target="_blank" rel="noopener">WhatsApp-এ মেসেজ <span>→</span></a>
-        <a class="cbtn" href="tel:+8801318024424">কল করুন: +880 1318-024424 <span>→</span></a>
+        <a class="cbtn wa" href="https://wa.me/8801895457979?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%95%E0%A6%BE%E0%A6%9C%20%E0%A6%95%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87" target="_blank" rel="noopener">WhatsApp-এ মেসেজ <span>→</span></a>
+        <a class="cbtn" href="tel:+8801895457979">কল করুন: +880 1895-457979 <span>→</span></a>
       </div>
     </div>
   </div>
 </section>
 
-<footer>© ২০২৬ HM Sayeed Ahmed · আরবি · বাংলা · ইংরেজি · WhatsApp: +880 1318-024424</footer>
+<footer>© ২০২৬ HMS Works · HM Sayeed Ahmed · আরবি · বাংলা · ইংরেজি · WhatsApp: +880 1895-457979</footer>
 
-<a class="fab" href="https://wa.me/8801318024424" target="_blank" rel="noopener">WhatsApp</a>
+<a class="fab" href="https://wa.me/8801895457979" target="_blank" rel="noopener">WhatsApp</a>
 
 <div class="lb" id="lb"><img alt=""></div>
 
