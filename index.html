@@ -83,6 +83,7 @@
   .vid video{width:100%;display:block;background:#000}
   .vid .cap{padding:12px 16px}
   .thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
+  .thumbs .wide-thumb{grid-column:1/-1}
   .thumbs img{width:100%;border-radius:14px;border:1px solid var(--line);display:block;cursor:zoom-in}
 
   /* steps */
@@ -240,9 +241,10 @@
       <div class="vid wide"><video controls preload="none" poster="media/3-tutorial-16x9-poster.jpg" src="media/3-tutorial-16x9.mp4"></video><div class="cap"><b>টিউটোরিয়াল ভিডিও</b><br><span class="tag">স্ক্রিন রেকর্ড · ১৬:৯</span></div></div>
     </div>
     <div class="thumbs">
-      <img src="media/1-before-after-house.webp" alt="থাম্বনেইল ১" loading="lazy">
-      <img src="media/2-story-umbrella.webp" alt="থাম্বনেইল ২" loading="lazy">
-      <img src="media/3-tech-tutorial-capcut.jpg" alt="থাম্বনেইল ৩" loading="lazy">
+      <img class="wide-thumb" src="media/thumb-long-16x9.webp" alt="লং ভিডিওর থাম্বনেইল" loading="lazy">
+      <img src="media/thumb-part1.webp" alt="শর্টসের থাম্বনেইল পর্ব ১" loading="lazy">
+      <img src="media/thumb-part3.webp" alt="শর্টসের থাম্বনেইল পর্ব ৩" loading="lazy">
+      <img src="media/1-before-after-house.webp" alt="আগে ও পরে থাম্বনেইল" loading="lazy">
     </div>
   </div>
 </section>
